@@ -59,4 +59,4 @@ doubao-skill-manager/
 
 ## 协议
 
-本项目基于 MIT 协议开源，详见 [LICENSE](LICENSE)。
+本项目采用 [PolyForm Noncommercial 1.0.0](LICENSE)：可以自用、修改和再分发，不能用于商业用途。
